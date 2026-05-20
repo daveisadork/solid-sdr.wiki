@@ -1,5 +1,3 @@
-# Using Caddy with SolidSDR
-
 ## Why Caddy?
 
 [Caddy](https://caddyserver.com) provides a simple way to serve SolidSDR in a Secure Context, allowing it to work on remote machines, including over the internet. There are many reverse proxy solutions, but Caddy can automatically create and manage certificates for you, which would otherwise be quite a hassle.
