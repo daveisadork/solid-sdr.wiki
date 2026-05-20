@@ -1,5 +1,3 @@
-# Secure Contexts
-
 ## What is a secure context?
 
 A [Secure Context](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts) refers to a website being accessed in such a way that your web browser considers the connection reasonably secure and private. In a practical terms, this means one of two things:
@@ -49,4 +47,6 @@ It could, but that would mean you would be responsible for coming up with a cert
 
 ### How do I set up a reverse proxy for SolidSDR?
 
-This is a _very_ large topic with infinite possible configurations, but we'll focus on a single recommended solution: [Caddy](https://caddyserver.com).
+This is a _very_ large topic with infinite possible configurations, but we do have a guide for using one recommended solution:
+
+[[Using Caddy with SolidSDR]]
