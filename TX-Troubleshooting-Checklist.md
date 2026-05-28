@@ -19,6 +19,7 @@ In Audio Settings (click gear icon in lower right, choose Audio Settings):
 - Correct Input Device is selected
 - Auto Gain Control switch is recommended to be **enabled** if available. This is a browser feature, not a radio feature.
 - Enable other available features as needed (echo cancellation, noise suppression, etc), again these are browser features, not radio features.
+- Level meter shows signal
 
 In the Radio Sidebar, P/CW section:
 - AF Input Source is set to PC
@@ -37,6 +38,7 @@ In DAX Settings (click gear icon in lower right, choose DAX Settings):
 - Correct Channel is selected (more on this below)
 - Reduced Bandwidth switch should always be **enabled**
 - All browser features (auto gain control, echo cancellation, noise suppression, voice isolation) are recommended to be **disabled** for DAX operation, especially when operating digital modes.
+- Level meter shows signal
 
 In the Radio Sidebar, P/CW section:
 - AF Input Source is set to PC
