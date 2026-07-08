@@ -1,6 +1,6 @@
 ## What is a secure context?
 
-A [Secure Context](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts) refers to a website being accessed in such a way that your web browser considers the connection reasonably secure and private. In a practical terms, this means one of two things:
+A [Secure Context](https://developer.mozilla.org/en-US/docs/Web/Security/Defenses/Secure_Contexts) refers to a website being accessed in such a way that your web browser considers the connection reasonably secure and private. In practical terms, this means one of two things:
 
 1. The address is considered local (i.e. on the same machine as your browser), for example:
    - http://localhost:8080
