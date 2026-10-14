@@ -52,3 +52,11 @@ In the Radio Sidebar, P/CW section:
 This is in reference to the Channel drop-downs in the DAX Settings dialog, _not_ the DAX channel number.
 
 If you are using some type of virtual audio cable device to get audio to and from another application, like WSJT-X, some implementations use the same device for both input _and_ output. This generally works ok, but internal buffering (in the virtual audio device) can result in retransmitting the tail of the received signal when switching to TX, which is obviously not desirable. Many apps like WSJT-X allow you to select only the left or right channel specifically for TX or RX, and SolidSDR does as well so you can effectively treat the left and right channels as separate devices, avoiding that brief TX overlap. If things don't seem to be working, make sure the channel selections are correct (as in set the same in SolidSDR and whatever other app), it's easy to mix them up. 
+
+## Additional Steps
+
+### Radio Reboot
+
+Sometimes the radio just won't use remote audio or DAX input. For me, this seems to happen most often following a power outage. If you've followed the above steps (confirming that the input/TX level meters in the Audio or DAX settings dialogs respond as expected), and the radio still isn't transmitting any audio, try rebooting the radio.
+
+In Radio Settings (click gear icon in lower right, choose Radio Setup), click the "Reboot Radio" button at the bottom of the "Radio Information" section.
